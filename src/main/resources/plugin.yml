@@ -1,0 +1,11 @@
+name: Sanki
+version: 1.0
+main: pl.eventowki.sanki.SankiPlugin
+api-version: '1.21'
+commands:
+  sanki:
+    usage: /sanki give [gracz] | /sanki reload
+    permission: sanki.admin
+permissions:
+  sanki.admin: {default: op}
+  sanki.use: {default: true}

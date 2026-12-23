@@ -1,0 +1,26 @@
+# Po zmianach: /sanki reload
+item:
+  material: STICK
+  name: "<aqua><bold>Sanki"
+  lore: ["<gray>Kliknij PPM, aby zjechac!"]
+  model: "santa:sled"
+czas-uzycia: 30        # sekundy jazdy
+odnowienie: 60         # sekundy, liczone od konca jazdy
+jazda:
+  max-predkosc: 0.6    # bloki na tick
+  predkosc-wstecz: 0.2
+  przyspieszenie: 0.03
+  tarcie: 0.97         # 0-1, im blizej 1 tym dluzej sie slizga
+  skret: 5.0           # stopnie na tick
+  wysokosc-wjazdu: 1.0 # na ile blokow wjezdza
+  mnoznik-lod-snieg: 1.4
+model:
+  skala: 1.4
+  wysokosc: 0.7
+  obrot: 180
+  siedzenie: 0.35
+zablokowane-swiaty: []
+wiadomosci:
+  cooldown: "<red>Poczekaj jeszcze %s s."
+  koniec: "<yellow>Koniec jazdy!"
+  swiat: "<red>Tu nie mozna jezdzic."
