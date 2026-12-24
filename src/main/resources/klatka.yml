@@ -1,0 +1,18 @@
+# Po zmianach: /klatka reload
+nazwa: "<!i><gold><bold>Klatka z Piernika"
+opis:
+  - "<!i><gray>Słodka, ale nie ma wyjścia."
+  - "<!i><yellow>▶ PPM <gray>- uwięź graczy obok"
+czas-w-klatce: 5      # sekundy
+odnowienie: 60        # co ile sekund mozna uzyc
+zasieg: 5             # z ilu blokow lapie graczy
+promien-wnetrza: 1    # 1 = srodek 3x3, 2 = 5x5
+wysokosc: 3
+zamknij-siebie: false # true do testow w pojedynke
+wiadomosc: "<gold>Siedzisz w klatce z piernika!"
+bloki:
+  sciany: SPRUCE_FENCE
+  rogi: PACKED_MUD
+  dach: SNOW_BLOCK
+  podloga: PACKED_MUD
+zablokowane-swiaty: []

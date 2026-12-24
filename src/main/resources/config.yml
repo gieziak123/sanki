@@ -1,8 +1,16 @@
 # Po zmianach: /sanki reload
 item:
   material: STICK
-  name: "<aqua><bold>Sanki"
-  lore: ["<gray>Kliknij PPM, aby zjechac!"]
+  name: "<!i><gradient:#7fe7ff:#ffffff><bold>❄ Sanki Mikołaja ❄"
+  lore:
+    - "<!i><dark_gray>Przedmiot eventowy • Święta 2026"
+    - ""
+    - "<!i><gray>Prosto z warsztatu elfów."
+    - "<!i><gray>Pędź po śniegu jak renifer!"
+    - ""
+    - "<!i><yellow>▶ PPM <gray>- przywołaj sanki"
+    - "<!i><yellow>▶ W/S A/D <gray>- jazda i skręt"
+    - "<!i><yellow>▶ Shift <gray>- zsiądź"
   model: "santa:sled"
 czas-uzycia: 30        # sekundy jazdy
 odnowienie: 60         # sekundy, liczone od konca jazdy

@@ -3,6 +3,9 @@ version: 1.0
 main: pl.eventowki.sanki.SankiPlugin
 api-version: '1.21'
 commands:
+  klatka:
+    usage: /klatka give [gracz] | /klatka reload
+    permission: sanki.admin
   sanki:
     usage: /sanki give [gracz] | /sanki reload
     permission: sanki.admin

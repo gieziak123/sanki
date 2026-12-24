@@ -33,14 +33,16 @@ public class SankiPlugin extends JavaPlugin implements Listener {
     private final Map<UUID, Ride> rides = new HashMap<>();
     private final Map<UUID, Long> cooldowns = new HashMap<>();
     private NamespacedKey key;
+    private Klatka klatka;
 
     @Override public void onEnable() {
+        klatka = new Klatka(this);
         saveDefaultConfig();
         key = new NamespacedKey(this, "sanki");
         getServer().getPluginManager().registerEvents(this, this);
         getServer().getScheduler().runTaskTimer(this, this::tick, 1, 1);
     }
-    @Override public void onDisable() { new ArrayList<>(rides.keySet()).forEach(this::stop); }
+    @Override public void onDisable() { if (klatka != null) klatka.clear(); new ArrayList<>(rides.keySet()).forEach(this::stop); }
 
     private Component text(String s) { return MiniMessage.miniMessage().deserialize(s); }
     private double num(String path) { return getConfig().getDouble(path); }
@@ -53,6 +55,10 @@ public class SankiPlugin extends JavaPlugin implements Listener {
         meta.lore(getConfig().getStringList("item.lore").stream().map(this::text).toList());
         meta.setItemModel(NamespacedKey.fromString(getConfig().getString("item.model")));
         meta.getPersistentDataContainer().set(key, PersistentDataType.BYTE, (byte) 1);
+        var cd = meta.getUseCooldown();
+        cd.setCooldownSeconds((float) Math.max(1, getConfig().getLong("odnowienie")));
+        cd.setCooldownGroup(key);
+        meta.setUseCooldown(cd);
         it.setItemMeta(meta);
         return it;
     }
@@ -165,6 +171,9 @@ public class SankiPlugin extends JavaPlugin implements Listener {
         Ride r = rides.remove(id);
         if (r == null) return;
         r.seat.remove(); r.model.remove();
+        Player p = Bukkit.getPlayer(id);
+        int ticks = (int) (getConfig().getLong("odnowienie") * 20);
+        if (p != null && ticks > 0) p.setCooldown(item(), ticks);
         cooldowns.put(id, System.currentTimeMillis() + getConfig().getLong("odnowienie") * 1000);
     }
 
