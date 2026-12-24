@@ -1,0 +1,18 @@
+# Po zmianach: /plaszcz reload
+material: DIAMOND_CHESTPLATE
+nazwa: "<!i><gradient:#7fe7ff:#d9f6ff><bold>❄ Płaszcz Lodowego Wędrowca ❄"
+opis:
+  - "<!i><gray>Utkany z mgły i szronu."
+  - ""
+  - "<!i><yellow>▶ Kucnij i stój <gray>- znikasz"
+czas-shiftowania: 3
+czas-niewidzialnosci: 10
+odnowienie: 60
+wymagaj-bezruchu: true
+widoczny-po-ruchu: false
+widoczny-po-uderzeniu: true
+widoczny-po-obrazeniach: false
+widoczny-po-puszczeniu-shifta: false
+ukryj-zbroje-i-nick: true
+czasteczki: true
+dzwiek: true

@@ -34,15 +34,17 @@ public class SankiPlugin extends JavaPlugin implements Listener {
     private final Map<UUID, Long> cooldowns = new HashMap<>();
     private NamespacedKey key;
     private Klatka klatka;
+    private Plaszcz plaszcz;
 
     @Override public void onEnable() {
         klatka = new Klatka(this);
+        plaszcz = new Plaszcz(this);
         saveDefaultConfig();
         key = new NamespacedKey(this, "sanki");
         getServer().getPluginManager().registerEvents(this, this);
         getServer().getScheduler().runTaskTimer(this, this::tick, 1, 1);
     }
-    @Override public void onDisable() { if (klatka != null) klatka.clear(); new ArrayList<>(rides.keySet()).forEach(this::stop); }
+    @Override public void onDisable() { if (klatka != null) klatka.clear(); if (plaszcz != null) plaszcz.clear(); new ArrayList<>(rides.keySet()).forEach(this::stop); }
 
     private Component text(String s) { return MiniMessage.miniMessage().deserialize(s); }
     private double num(String path) { return getConfig().getDouble(path); }
