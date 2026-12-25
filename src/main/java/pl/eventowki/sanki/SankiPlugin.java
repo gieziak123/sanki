@@ -39,6 +39,7 @@ public class SankiPlugin extends JavaPlugin implements Listener {
     @Override public void onEnable() {
         klatka = new Klatka(this);
         plaszcz = new Plaszcz(this);
+        new Tarcza(this);
         saveDefaultConfig();
         key = new NamespacedKey(this, "sanki");
         getServer().getPluginManager().registerEvents(this, this);

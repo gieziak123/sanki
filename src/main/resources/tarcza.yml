@@ -1,0 +1,12 @@
+# Po zmianach: /tarcza reload
+nazwa: "<!i><gradient:#7fe7ff:#d9f6ff><bold>❄ Lodowa Tarcza ❄"
+opis:
+  - "<!i><gray>Zimna jak serce zimy."
+  - "<!i><yellow>▶ Blok <gray>- odpycha napastnika"
+odepchniecie: 1.0       # w przyblizeniu w blokach
+podbicie: 0.2
+odnowienie: 0           # sekundy, 0 = brak
+cooldown-blokuje-tarcze: false   # true = szara zaslona jak na perle (po zmianie wez nowa tarcze)
+odpychaj-przy-siekierze: false
+dzwiek: true
+czasteczki: true
