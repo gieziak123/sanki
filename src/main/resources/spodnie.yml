@@ -1,0 +1,12 @@
+# Po zmianach: /spodnie reload
+material: DIAMOND_LEGGINGS
+nazwa: "<!i><gradient:#4ade5a:#ff5555><bold>Spodnie Świątecznego Skrzata"
+opis:
+  - "<!i><gray>Małe nóżki, wielkie psoty."
+  - "<!i><yellow>▶ 2x Shift <gray>- stajesz się mały"
+rozmiar: 0.4                    # 1.0 = normalny
+czas-trwania: 5                 # sekundy
+odnowienie: 60                  # sekundy, liczone od konca
+czas-na-podwojny-shift-ms: 400
+czasteczki: true
+dzwiek: true

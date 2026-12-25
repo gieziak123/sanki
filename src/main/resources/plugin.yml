@@ -3,6 +3,9 @@ version: 1.0
 main: pl.eventowki.sanki.SankiPlugin
 api-version: '1.21'
 commands:
+  spodnie:
+    usage: /spodnie give [gracz] | /spodnie reload
+    permission: sanki.admin
   tarcza:
     usage: /tarcza give [gracz] | /tarcza reload
     permission: sanki.admin
